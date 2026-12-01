@@ -6,7 +6,8 @@ function App() {
       <h1>VladimirTang</h1>
       <p>哪怕风霜雨露只信双手万能</p>
       <p>
-        LongLiveEnverHoxha <a href="https://github.com/Vladimir-Tang">github</a>
+        LongLive<span className="hl">EnverHoxha</span>{' '}
+        <a href="https://github.com/Vladimir-Tang">github</a>
       </p>
     </main>
   )
